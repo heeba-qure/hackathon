@@ -1,0 +1,99 @@
+/* Warior App Styles */
+.App {
+  text-align: center;
+  background: #ffffff;
+  min-height: 100vh;
+  color: #1a1a1a;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background: linear-gradient(135deg, #F3DFCD 0%, #FF7869 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #1a1a1a;
+}
+
+.App-link {
+  color: #9C5CDB;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Warior Gradient Classes */
+.warior-gradient-orange {
+  background: linear-gradient(135deg, #F3DFCD 0%, #FF7869 100%);
+}
+
+.warior-gradient-pink {
+  background: linear-gradient(135deg, #EBB0ED 0%, #FF7869 100%);
+}
+
+.warior-gradient-purple {
+  background: linear-gradient(135deg, #98AED9 0%, #9C5CDB 100%);
+}
+
+.warior-surface {
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+/* Button gradients */
+.warior-btn-orange {
+  background: linear-gradient(135deg, #F3DFCD 0%, #FF7869 100%);
+  color: #1a1a1a;
+  border: none;
+  font-weight: 600;
+}
+
+.warior-btn-pink {
+  background: linear-gradient(135deg, #EBB0ED 0%, #FF7869 100%);
+  color: #1a1a1a;
+  border: none;
+  font-weight: 600;
+}
+
+.warior-btn-purple {
+  background: linear-gradient(135deg, #98AED9 0%, #9C5CDB 100%);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+/* Card styles with gradients */
+.warior-card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.warior-card-header {
+  background: linear-gradient(135deg, #EBB0ED 0%, #FF7869 100%);
+  color: #1a1a1a;
+  border-radius: 12px 12px 0 0;
+  padding: 1rem;
+  font-weight: 600;
+}

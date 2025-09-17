@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shapeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3DFCD" />
+      <stop offset="30%" stop-color="#EBB0ED" />
+      <stop offset="60%" stop-color="#98AED9" />
+      <stop offset="100%" stop-color="#9C5CDB" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7869" />
+      <stop offset="50%" stop-color="#EBB0ED" />
+      <stop offset="100%" stop-color="#9C5CDB" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" fill="#000000" rx="64"/>
+  
+  <!-- Geometric shape -->
+  <path d="M128 96 L320 96 L256 352 L128 96 Z" fill="url(#shapeGradient)"/>
+  <path d="M128 96 L192 224 L256 160 L128 96 Z" fill="url(#shapeGradient)" opacity="0.8"/>
+  
+  <!-- Text "Warior" -->
+  <text x="352" y="320" font-family="Arial, sans-serif" font-size="96" font-weight="bold" fill="url(#textGradient)">Warior</text>
+</svg>
